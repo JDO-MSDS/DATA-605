@@ -1,0 +1,5 @@
+CurrentState,Active,Occasional,Inactive,Churned
+Active,700,180,60,60
+Occasional,150,500,200,150
+Inactive,40,200,400,360
+Churned,0,0,0,1000
